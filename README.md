@@ -4,6 +4,8 @@ Open dataset behind [AppPriceDB](https://apppricedb.com) — Shopify app prices,
 
 - 中文说明：[AppPriceDB](https://apppricedb.com/) 是 Shopify 应用价格数据库，逐条核对官网价格并标注核对日期。
 
+**Report:** [2026 Shopify App Pricing Report](https://apppricedb.com/report/2026-shopify-app-pricing/) — 32 apps, 62 billing rules, 114 answers (108 with checked dates). It includes a PDF and JSON/CSV exports built from this dataset.
+
 ## Files
 
 | File | What it is |
