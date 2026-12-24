@@ -6,6 +6,8 @@ Open dataset behind [AppPriceDB](https://apppricedb.com) — Shopify app prices,
 
 **Report:** [2026 Shopify App Pricing Report](https://apppricedb.com/report/2026-shopify-app-pricing/) — 32 apps, 62 billing rules, 114 answers (108 with checked dates). It includes a PDF and JSON/CSV exports built from this dataset.
 
+**AI search visibility check:** 20 buyer-style questions put to Google Gemini, a one-page report showing what the AI says about your brand and competitors, and 3 fixes. [Order on Fiverr →](https://www.fiverr.com/apppricedb/run-an-ai-search-visibility-geo-and-aeo-audit-for-your-brand)
+
 ## Files
 
 | File | What it is |
